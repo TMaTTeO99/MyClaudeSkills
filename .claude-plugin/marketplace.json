@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "my-claude-skills",
+  "description": "Le mie skill personali per Claude Code",
+  "owner": {
+    "name": "TMaTTeO99"
+  },
+  "plugins": [
+    {
+      "name": "second-brain",
+      "description": "Metodo di lavoro strutturato tra una sessione e l'altra: CLAUDE.md, documentazione in docs/ con Structurizr, piano feature/task/sottotask, diario",
+      "source": "./plugins/second-brain",
+      "category": "productivity"
+    }
+  ]
+}

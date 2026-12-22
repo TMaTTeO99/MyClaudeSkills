@@ -1,6 +1,6 @@
 {
   "name": "second-brain",
   "description": "Metodo di lavoro strutturato tra una sessione e l'altra: CLAUDE.md, documentazione in docs/ con Structurizr, piano feature/task/sottotask, diario",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "keywords": ["metodo", "progettazione", "structurizr", "piano"]
 }

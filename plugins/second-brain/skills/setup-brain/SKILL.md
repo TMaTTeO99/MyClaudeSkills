@@ -27,6 +27,13 @@ segue:
    - Domande invece di assunzioni: se un requisito è ambiguo o mancano
      informazioni per procedere bene, fammi domande mirate invece di
      assumere e procedere.
+   - Scrivi in modo chiaro, come a una persona: frasi complete e
+     discorsive, non elenchi compressi di percorsi, sigle e gergo. Quando
+     proponi una struttura (cartelle, progetti, componenti) spiega a cosa
+     serve ogni elemento e perché esiste; quando dici che qualcosa cambia,
+     spiega cosa significa concretamente rispetto a oggi; quando usi un
+     termine tecnico non ovvio, spiegalo. Meglio qualche riga in più che
+     una riga criptica.
    - Fine task: a fine di ogni task significativo, riassumi cosa è stato
      fatto, cosa NON è stato fatto (se qualcosa è rimasto fuori), e se ci
      sono rischi/debiti tecnici introdotti.
@@ -42,13 +49,18 @@ segue:
        accettazione (come si verifica che è finito).
      - Sottotask (F1.T1.S1, …): un singolo passaggio concreto (una classe,
        una configurazione, un test), con chi lo fa (tu o io) e lo stato.
-     Stati: Da fare, In corso, Fatto, Bloccato (con il motivo). Regole:
+     Stati: Proposto (scritto ma non ancora approvato), Da fare, In corso,
+     Fatto, Bloccato (con il motivo). Regole:
      - Non iniziare una feature, un task o un sottotask che non ti ho
        assegnato, e non passare al successivo da solo.
      - Quando inizio una feature o un task, proponi prima la scomposizione
-       (task o sottotask, con obiettivo e criteri di accettazione) e
-       ASPETTA la mia approvazione prima di scrivere codice. Se un task
-       supera una sessione, va diviso.
+       (task o sottotask, con obiettivo e criteri di accettazione).
+       La proposta va SCRITTA SUBITO in PIANO_DI_LAVORO.md, con stato
+       Proposto, non solo mostrata in chat: così resta traccia anche se la
+       sessione si interrompe. Poi ASPETTA la mia approvazione prima di
+       scrivere codice; quando approvo, porta lo stato a Da fare e applica
+       nel piano le eventuali correzioni. Se un task supera una sessione,
+       va diviso.
      - Implementa solo i sottotask assegnati, uno alla volta. Alla fine di
        ciascuno: riassumi cosa hai cambiato (con link al codice), di' come
        l'hai verificato e cosa non hai potuto verificare, aggiorna
@@ -153,10 +165,11 @@ segue:
      (F1.T1.S1, …) con descrizione breve, chi lo fa (tu o io) e stato
    - "Da valutare": le cose emerse durante il lavoro ma fuori dal perimetro
      del momento, da decidere se e quando fare
-   Stati: Da fare, In corso, Fatto, Bloccato (con il motivo). Nella prima
-   versione l'elenco delle feature è una proposta da rivedere con me; task e
-   sottotask si definiscono solo quando decido di iniziare una feature, non
-   prima. Aggiornalo alla fine di ogni sottotask completato e ogni volta che
+   Stati: Proposto, Da fare, In corso, Fatto, Bloccato (con il motivo).
+   Nella prima versione l'elenco delle feature è una proposta da rivedere
+   con me; task e sottotask si definiscono solo quando decido di iniziare
+   una feature, non prima, e si scrivono nel piano già al momento della
+   proposta (stato Proposto), non dopo l'approvazione. Aggiornalo alla fine di ogni sottotask completato e ogni volta che
    ridefiniamo un pezzo di lavoro, non solo su mia richiesta esplicita.
 
 4. Crea un file DIARIO_DI_LAVORO.md nella root del progetto: un diario di
